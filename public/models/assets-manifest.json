@@ -1,0 +1,432 @@
+{
+  "generator": "Blender 3.4.1",
+  "triangleBudget": 50000,
+  "totalTriangles": 357335,
+  "assets": [
+    {
+      "id": "duck_egg",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/duck_egg.blend",
+      "glbPath": "models/duck_egg.glb",
+      "triangleCount": 168
+    },
+    {
+      "id": "courtyard_pottery",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/courtyard_pottery.blend",
+      "glbPath": "models/courtyard_pottery.glb",
+      "triangleCount": 20400
+    },
+    {
+      "id": "porch_decor",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/porch_decor.blend",
+      "glbPath": "models/porch_decor.glb",
+      "triangleCount": 10833
+    },
+    {
+      "id": "animal_pig",
+      "category": "animal",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/animal_pig.blend",
+      "glbPath": "models/animal_pig.glb",
+      "triangleCount": 16000
+    },
+    {
+      "id": "animal_dog",
+      "category": "animal",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/animal_dog.blend",
+      "glbPath": "models/animal_dog.glb",
+      "triangleCount": 19278
+    },
+    {
+      "id": "tree_pastoral",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/tree_pastoral.blend",
+      "glbPath": "models/tree_pastoral.glb",
+      "triangleCount": 18156
+    },
+    {
+      "id": "bamboo_rural",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/bamboo_rural.blend",
+      "glbPath": "models/bamboo_rural.glb",
+      "triangleCount": 16266
+    },
+    {
+      "id": "meadow_patch",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/meadow_patch.blend",
+      "glbPath": "models/meadow_patch.glb",
+      "triangleCount": 2030
+    },
+    {
+      "id": "feed_bin",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/feed_bin.blend",
+      "glbPath": "models/feed_bin.glb",
+      "triangleCount": 6816
+    },
+    {
+      "id": "pig_trough",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/pig_trough.blend",
+      "glbPath": "models/pig_trough.glb",
+      "triangleCount": 1900
+    },
+    {
+      "id": "pig_shelter",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/pig_shelter.blend",
+      "glbPath": "models/pig_shelter.glb",
+      "triangleCount": 4980
+    },
+    {
+      "id": "animal_cow",
+      "category": "animal",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/animal_cow.blend",
+      "glbPath": "models/animal_cow.glb",
+      "triangleCount": 24480
+    },
+    {
+      "id": "animal_chicken",
+      "category": "animal",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/animal_chicken.blend",
+      "glbPath": "models/animal_chicken.glb",
+      "triangleCount": 11200
+    },
+    {
+      "id": "animal_duck",
+      "category": "animal",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/animal_duck.blend",
+      "glbPath": "models/animal_duck.glb",
+      "triangleCount": 11199
+    },
+    {
+      "id": "animal_goose",
+      "category": "animal",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/animal_goose.blend",
+      "glbPath": "models/animal_goose.glb",
+      "triangleCount": 11200
+    },
+    {
+      "id": "animal_cat",
+      "category": "animal",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/animal_cat.blend",
+      "glbPath": "models/animal_cat.glb",
+      "triangleCount": 13499
+    },
+    {
+      "id": "coop_real",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/coop_real.blend",
+      "glbPath": "models/coop_real.glb",
+      "triangleCount": 916
+    },
+    {
+      "id": "pond_reeds",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/pond_reeds.blend",
+      "glbPath": "models/pond_reeds.glb",
+      "triangleCount": 3958
+    },
+    {
+      "id": "pond_rock",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/pond_rock.blend",
+      "glbPath": "models/pond_rock.glb",
+      "triangleCount": 664
+    },
+    {
+      "id": "hay_bale",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/hay_bale.blend",
+      "glbPath": "models/hay_bale.glb",
+      "triangleCount": 2880
+    },
+    {
+      "id": "electric_tricycle",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/electric_tricycle.blend",
+      "glbPath": "models/electric_tricycle.glb",
+      "triangleCount": 13500
+    },
+    {
+      "id": "manure_pile",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/manure_pile.blend",
+      "glbPath": "models/manure_pile.glb",
+      "triangleCount": 1920
+    },
+    {
+      "id": "market_box",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/market_box.blend",
+      "glbPath": "models/market_box.glb",
+      "triangleCount": 1944
+    },
+    {
+      "id": "compost_pit",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/compost_pit.blend",
+      "glbPath": "models/compost_pit.glb",
+      "triangleCount": 168
+    },
+    {
+      "id": "pet_bowl",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/pet_bowl.blend",
+      "glbPath": "models/pet_bowl.glb",
+      "triangleCount": 112
+    },
+    {
+      "id": "rice_clump",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/rice_clump.blend",
+      "glbPath": "models/rice_clump.glb",
+      "triangleCount": 616
+    },
+    {
+      "id": "woodland_tree",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/woodland_tree.blend",
+      "glbPath": "models/woodland_tree.glb",
+      "triangleCount": 1980
+    },
+    {
+      "id": "woodland_pine",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/woodland_pine.blend",
+      "glbPath": "models/woodland_pine.glb",
+      "triangleCount": 1942
+    },
+    {
+      "id": "drying_corn",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/drying_corn.blend",
+      "glbPath": "models/drying_corn.glb",
+      "triangleCount": 13000
+    },
+    {
+      "id": "drying_chili",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/drying_chili.blend",
+      "glbPath": "models/drying_chili.glb",
+      "triangleCount": 8999
+    },
+    {
+      "id": "soil_bed",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/soil_bed.blend",
+      "glbPath": "models/soil_bed.glb",
+      "triangleCount": 1152
+    },
+    {
+      "id": "cabbage_crop",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/cabbage_crop.blend",
+      "glbPath": "models/cabbage_crop.glb",
+      "triangleCount": 5863
+    },
+    {
+      "id": "tool_hand",
+      "category": "tool",
+      "pivotConvention": "handle_origin",
+      "blendPath": "blender/sources/tool_hand.blend",
+      "glbPath": "models/tool_hand.glb",
+      "triangleCount": 2916
+    },
+    {
+      "id": "tool_feed_scoop",
+      "category": "tool",
+      "pivotConvention": "handle_origin",
+      "blendPath": "blender/sources/tool_feed_scoop.blend",
+      "glbPath": "models/tool_feed_scoop.glb",
+      "triangleCount": 8542
+    },
+    {
+      "id": "tool_hoe",
+      "category": "tool",
+      "pivotConvention": "handle_origin",
+      "blendPath": "blender/sources/tool_hoe.blend",
+      "glbPath": "models/tool_hoe.glb",
+      "triangleCount": 3816
+    },
+    {
+      "id": "tool_shovel",
+      "category": "tool",
+      "pivotConvention": "handle_origin",
+      "blendPath": "blender/sources/tool_shovel.blend",
+      "glbPath": "models/tool_shovel.glb",
+      "triangleCount": 4248
+    },
+    {
+      "id": "tool_water_bucket",
+      "category": "tool",
+      "pivotConvention": "handle_origin",
+      "blendPath": "blender/sources/tool_water_bucket.blend",
+      "glbPath": "models/tool_water_bucket.glb",
+      "triangleCount": 4758
+    },
+    {
+      "id": "firewood_stack",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/firewood_stack.blend",
+      "glbPath": "models/firewood_stack.glb",
+      "triangleCount": 3240
+    },
+    {
+      "id": "sign_pig",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/sign_pig.blend",
+      "glbPath": "models/sign_pig.glb",
+      "triangleCount": 348
+    },
+    {
+      "id": "sign_cow",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/sign_cow.blend",
+      "glbPath": "models/sign_cow.glb",
+      "triangleCount": 348
+    },
+    {
+      "id": "sign_chicken",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/sign_chicken.blend",
+      "glbPath": "models/sign_chicken.glb",
+      "triangleCount": 348
+    },
+    {
+      "id": "sign_pond",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/sign_pond.blend",
+      "glbPath": "models/sign_pond.glb",
+      "triangleCount": 348
+    },
+    {
+      "id": "sign_garden",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/sign_garden.blend",
+      "glbPath": "models/sign_garden.glb",
+      "triangleCount": 348
+    },
+    {
+      "id": "sign_market",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/sign_market.blend",
+      "glbPath": "models/sign_market.glb",
+      "triangleCount": 348
+    },
+    {
+      "id": "well",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/well.blend",
+      "glbPath": "models/well.glb",
+      "triangleCount": 3790
+    },
+    {
+      "id": "farm_paving",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/farm_paving.blend",
+      "glbPath": "models/farm_paving.glb",
+      "triangleCount": 2896
+    },
+    {
+      "id": "courtyard_shell",
+      "category": "architecture",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/courtyard_shell.blend",
+      "glbPath": "models/courtyard_shell.glb",
+      "triangleCount": 7488
+    },
+    {
+      "id": "pigpen_fence",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/pigpen_fence.blend",
+      "glbPath": "models/pigpen_fence.glb",
+      "triangleCount": 900
+    },
+    {
+      "id": "garden_trellis",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/garden_trellis.blend",
+      "glbPath": "models/garden_trellis.glb",
+      "triangleCount": 5416
+    },
+    {
+      "id": "grass_tuft",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/grass_tuft.blend",
+      "glbPath": "models/grass_tuft.glb",
+      "triangleCount": 1240
+    },
+    {
+      "id": "valley_terrain",
+      "category": "prop",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/valley_terrain.blend",
+      "glbPath": "models/valley_terrain.glb",
+      "triangleCount": 34688
+    },
+    {
+      "id": "farmhouse",
+      "category": "architecture",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/farmhouse.blend",
+      "glbPath": "models/farmhouse.glb",
+      "triangleCount": 19134
+    },
+    {
+      "id": "village_house",
+      "category": "architecture",
+      "pivotConvention": "bottom_center",
+      "blendPath": "blender/sources/village_house.blend",
+      "glbPath": "models/village_house.glb",
+      "triangleCount": 4156
+    }
+  ],
+  "maxTriangleBudget": 370000
+}

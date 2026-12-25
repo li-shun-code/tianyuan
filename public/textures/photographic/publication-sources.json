@@ -1,0 +1,50 @@
+{
+  "stone_source": {
+    "source": "https://polyhaven.com/a/stone_wall",
+    "license": "CC0 1.0",
+    "maps": {
+      "diff": {
+        "file": "stone_source_diff.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_wall/stone_wall_diff_1k.jpg",
+        "size": 836975,
+        "sha256": "390969aead48d9a10ac731a5e0af8761cc4ed89faa02ba775b913930b4398d87"
+      }
+    }
+  },
+  "roof_source": {
+    "source": "https://polyhaven.com/a/grey_roof_01",
+    "license": "CC0 1.0",
+    "maps": {
+      "diff": {
+        "file": "roof_source_diff.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_01/grey_roof_01_diff_1k.jpg",
+        "size": 419760,
+        "sha256": "d988fc8e8dcf3d817d15d84e1cb1d9131095184c74c5f7b18b6491103489c2bd"
+      }
+    }
+  },
+  "marble_source": {
+    "source": "https://polyhaven.com/a/white_marble",
+    "license": "CC0 1.0",
+    "maps": {
+      "diff": {
+        "file": "marble_source_diff.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_marble/white_marble_diff_1k.jpg",
+        "size": 475514,
+        "sha256": "8698a796992c319ab456414542ba8e5aaa7d788935d518ef12fd9f2692f0e2bc"
+      }
+    }
+  },
+  "tile_source": {
+    "source": "https://polyhaven.com/a/marble_tiles",
+    "license": "CC0 1.0",
+    "maps": {
+      "diff": {
+        "file": "tile_source_diff.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_tiles/marble_tiles_diff_1k.jpg",
+        "size": 957660,
+        "sha256": "679a968691429536b9f39622472380b5b9ced855f6423c4bb51774f4d7818963"
+      }
+    }
+  }
+}

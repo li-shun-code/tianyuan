@@ -1,0 +1,60 @@
+import { describe, expect, it } from 'vitest';
+import { executeChore, selectTool } from '../src/simulation/choreEngine';
+import { createInitialWorldState } from '../src/simulation/worldInit';
+import { deserializeWorld, serializeWorld } from '../src/simulation/persistence';
+import { tickClockAndWeather } from '../src/simulation/clockWeather';
+import type { WorldState, ToolId, ChoreTargetType } from '../src/simulation/types';
+const act = (s: WorldState, tool: ToolId, type: ChoreTargetType, id: string): WorldState => {
+  const result = executeChore(selectTool(s, tool), { targetType: type, targetId: id });
+  expect(result.result.ok, result.result.message).toBe(true);
+  return result.nextState;
+};
+describe('Repeatable farm season', () => {
+  it('plants only in worked soil, grows through watered nights, harvests and sells a crop', () => {
+    let s = createInitialWorldState();
+    const id = 'soil_1';
+    expect(executeChore(s,{targetType:'soil_plot',targetId:id}).result.ok).toBe(false);
+    s=act(s,'hoe','soil_plot',id);
+    s=act(s,'hand','soil_plot',id);
+    expect(s.soilPlots[0].crop?.growthDays).toBe(0);
+    s=act(s,'water_bucket','well','well');
+    s=act(s,'water_bucket','soil_plot',id);
+    s=act(s,'hand','farmhouse_door','farmhouse_door');
+    expect(s.soilPlots[0].crop?.growthDays).toBe(1);
+    s=act(s,'hand','farmhouse_door','farmhouse_door');
+    expect(s.soilPlots[0].crop?.growthDays).toBe(1);
+    s=act(s,'water_bucket','soil_plot',id);
+    s=act(s,'hand','farmhouse_door','farmhouse_door');
+    expect(s.soilPlots[0].crop?.growthDays).toBe(2);
+    s=act(s,'hand','soil_plot',id);
+    expect(s.inventory.vegetables).toBe(3);
+    expect(s.soilPlots[0].crop).toBeUndefined();
+    const coins=s.inventory.coins;
+    s=act(s,'hand','market_box','market_box');
+    expect(s.inventory.vegetables).toBe(0);
+    expect(s.inventory.coins).toBeGreaterThan(coins);
+    expect(deserializeWorld(serializeWorld(s)).state.inventory.coins).toBe(s.inventory.coins);
+  });
+  it('advances hydrated crops once across natural midnight, not each frame', () => {
+    let s=createInitialWorldState();
+    s=act(s,'hoe','soil_plot','soil_1');
+    s=act(s,'hand','soil_plot','soil_1');
+    s=act(s,'water_bucket','well','well');
+    s=act(s,'water_bucket','soil_plot','soil_1');
+    s=tickClockAndWeather({...s,timeMinutes:1439},1);
+    expect(s.soilPlots[0].crop?.growthDays).toBe(1);
+    s=tickClockAndWeather(s,1);
+    expect(s.soilPlots[0].crop?.growthDays).toBe(1);
+  });
+  it('adds missing economy fields to old saves without wiping inventory or day', () => {
+    const original=createInitialWorldState();
+    original.day=8; original.inventory.chickenEggs=4;
+    const json=JSON.parse(serializeWorld(original));
+    for (const key of ['coins','vegetables','seedPackets','feedStock']) delete json.state.inventory[key];
+    const restoration=deserializeWorld(JSON.stringify(json));
+    expect(restoration.recovered).toBe(false);
+    expect(restoration.state.day).toBe(8);
+    expect(restoration.state.inventory.chickenEggs).toBe(4);
+    expect(restoration.state.inventory.seedPackets).toBeGreaterThan(0);
+  });
+});

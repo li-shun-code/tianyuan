@@ -1,0 +1,66 @@
+Tianyuan third-party asset and runtime notices
+
+Models: Tevy and Mint, CC0 1.0 Universal.
+Photos and HDRIs: Poly Haven, CC0 1.0 Universal.
+License terms: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+https://polyhaven.com/license
+Specific sources:
+- https://mint.gg/free-3d-models/calico-cat
+- https://mint.gg/free-3d-models/electric-cargo-tricycle
+- https://mint.gg/free-3d-models/farm-hen
+- https://mint.gg/free-3d-models/napa-cabbage
+- https://mint.gg/free-3d-models/shiba-inu-dog
+- https://mint.gg/free-3d-models/white-goose
+- https://mint.gg/free-3d-models/white-pekin-duck
+- https://polyhaven.com/a/brick_wall_08
+- https://polyhaven.com/a/brown_mud_02
+- https://polyhaven.com/a/concrete_floor_01
+- https://polyhaven.com/a/concrete_floor_02
+- https://polyhaven.com/a/farm_field_puresky
+- https://polyhaven.com/a/grass_path_3
+- https://polyhaven.com/a/grey_roof_01
+- https://polyhaven.com/a/leafy_grass
+- https://polyhaven.com/a/marble_tiles
+- https://polyhaven.com/a/rustig_koppie_puresky
+- https://polyhaven.com/a/stone_wall
+- https://polyhaven.com/a/weathered_brown_planks
+- https://polyhaven.com/a/white_marble
+- https://polyhaven.com/a/white_plaster_rough_01
+- https://tevy.dev/models/apple-tree
+- https://tevy.dev/models/bamboo-clump
+- https://tevy.dev/models/cattail-clump
+- https://tevy.dev/models/chicken-coop
+- https://tevy.dev/models/dairy-cow
+- https://tevy.dev/models/grey-alder
+- https://tevy.dev/models/limestone-boulder-medium
+- https://tevy.dev/models/meadow-grass-patch
+- https://tevy.dev/models/pig
+- https://tevy.dev/models/scots-pine
+- https://tevy.dev/models/square-straw-bale
+- https://tevy.dev/models/village-well
+
+Some models and photographs have been locally adapted. No new license for the project's own source code is asserted.
+
+Runtime dependency: Three.js
+
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

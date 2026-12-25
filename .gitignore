@@ -1,0 +1,32 @@
+node_modules/
+dist/
+.worktrees/
+.plan-progress/
+*.log
+
+# Local real-browser verification outputs
+qa/
+__pycache__/
+*.blend1
+
+# Private agent metadata, local settings, credentials, saves and test recordings
+.agents/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.sqlite
+*.sqlite3
+*.db
+*.blend2
+*.blend3
+*.mp4
+*.webm
+*.pack
+*.bak
+coverage/
+.DS_Store
+Thumbs.db

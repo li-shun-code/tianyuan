@@ -1,0 +1,32 @@
+{
+  "name": "rural-life-simulator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "lint": "eslint src tests",
+    "assets:build": "python blender/publication_textures.py && blender --background --python blender/generate_assets.py && blender --background --python blender/pastoral_phase1.py && blender --background --python blender/realistic_assets.py && python blender/phase2_textures.py && blender --background --python blender/realistic_phase2.py && blender --background --python blender/phase2_vegetation.py && blender --background --python blender/phase2_details.py && blender --background --python blender/phase2_optimize.py && blender --background --python blender/phase2_soil.py && python blender/pond_normal.py && python blender/phase3_textures.py && blender --background --python blender/phase3_details.py && blender --background --python blender/phase3_grounding.py && python blender/phase4_facade_textures.py && blender --background --python blender/phase4_photoreal.py",
+    "assets:verify": "python blender/verify_assets.py",
+    "assets:repaint": "python blender/pastoral_textures.py",
+    "assets:realistic": "blender --background --python blender/realistic_assets.py",
+    "assets:photos": "python blender/phase4_photo_sources.py",
+    "assets:publication-verify": "python blender/verify_publication.py"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/three": "^0.170.0",
+    "@typescript-eslint/eslint-plugin": "^8.15.0",
+    "@typescript-eslint/parser": "^8.15.0",
+    "eslint": "^9.15.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.1",
+    "vitest": "^2.1.6"
+  }
+}
